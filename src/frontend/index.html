@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Shopping List</title>
+    <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+<h1>Shopping List</h1>
+
+<section id="list-controls">
+    <input id="list-id-input" placeholder="List ID" />
+    <button onclick="loadList()">Load List</button>
+    <button onclick="createList()">Create New List</button>
+    <button onclick="deleteList()">Delete List</button>
+</section>
+
+<section id="items">
+    <h2>Items</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Target</th>
+                <th>Acquired</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="items-body"></tbody>
+    </table>
+</section>
+
+<section id="add-item">
+    <h2>Add Item</h2>
+    <input id="item-name" placeholder="Name" />
+    <input id="item-target" type="number" placeholder="Target" min="0"/>
+    <input id="item-acquired" type="number" placeholder="Acquired" min="0"/>
+    <button onclick="addItem()">Add</button>
+</section>
+
+<pre id="debug"></pre>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
